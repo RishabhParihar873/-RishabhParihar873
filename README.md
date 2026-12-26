@@ -24,4 +24,4 @@ I am a **Data Engineer** based in **Pune, India**, specializing in designing and
 
 ### 📫 Connect With Me
 * **Email:** rishabhparihar873@gmail.com
-* **LinkedIn:** [Add your LinkedIn profile link here]
+* **LinkedIn:** [[(https://www.linkedin.com/in/rishabhparihar/)]]
